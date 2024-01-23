@@ -1,4 +1,4 @@
-# FIA Payment Integration System
+# FIA Main Payment React Integration System
 
 Sistema de Integração de Pagamentos de Insumos para Apresentações - Federação Internacional Automobilística
 
@@ -9,7 +9,7 @@ Sistema de Integração de Pagamentos de Insumos para Apresentações - Federaç
 
 ## 📋 Sobre o Projeto
 
-O **FIA Payment Integration System** é uma solução completa para gerenciamento e processamento de pagamentos relacionados aos insumos necessários para apresentações e eventos da Federação Internacional Automobilística (FIA). O sistema oferece integração com múltiplos gateways de pagamento, gestão de fornecedores, controle de estoque e relatórios financeiros.
+O **FIA Main Payment React Integration System** é uma solução completa para gerenciamento e processamento de pagamentos relacionados aos insumos necessários para apresentações e eventos da Federação Internacional Automobilística (FIA). O sistema oferece integração com múltiplos gateways de pagamento, gestão de fornecedores, controle de estoque e relatórios financeiros.
 
 ### Objetivos Principais
 
